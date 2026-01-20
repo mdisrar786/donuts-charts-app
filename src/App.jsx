@@ -28,7 +28,7 @@ return (
 </div>
 
 
-<DataTable data={filteredData} />
+<DataTable data={filteredData} className='gap-6' />
 </div>
 )
 }
